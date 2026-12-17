@@ -2,64 +2,65 @@
 
 # Phattaraphol Unkamnerd
 
----
-
-As a Data Science student at **Silpakorn University**, I have a strong foundation in **machine learning**, **deep learning**, and **artificial intelligence**. My aim is to apply my expertise in developing and fine-tuning advanced predictive models, AI-driven solutions, and automation systems. With hands-on experience in building machine learning and deep learning models, I am well-equipped to tackle complex data problems and create impactful, scalable solutions. I am passionate about harnessing the power of AI to drive innovation and solve real-world challenges, focusing on delivering meaningful insights and results through data-driven methodologies.
+**AI and Machine Learning Engineer** at CUBIC X · Bangkok, Thailand
 
 ---
 
-## 🛠 **Technical Skills**
-
-- **Machine Learning**  
-- **Deep Learning**  
-- **Web Scraping**  
-- **Data Wrangling & Preprocessing**  
-- **Data Analysis & EDA**  
-- **Data Visualization**  
-- **Time Series Analysis & Forecasting**  
-- **Natural Language Processing**
+I build AI systems that keep running after the demo ends. If a system still needs me to run it, I don't consider it finished, so I automate the whole path from data to deployment and validate what comes out of a model instead of trusting it. I specialize in **Generative AI**, **RAG**, and **multimodal pipelines**, and I lead the AI team at CUBIC X while staying hands-on.
 
 ---
 
-## 💻 **Software & Tools**
+## 🧠 **What I Do**
 
-- **Visual Studio Code**  
-- **Google Colab**  
-- **RStudio**  
-- **Roboflow**  
-- **MySQL**  
-- **RapidMiner**  
-- **Power BI**  
-- **Tableau**  
-- **MongoDB**  
-- **Microsoft Azure** (Document Intelligences, Synapse)
-- **n8n**
+- **Conversational AI & Agents**: Build tool-calling agents with LangGraph that answer over text, voice, and image, grounded in structured fact sheets and permission-aware vector knowledge bases.
+- **RAG & Evaluation**: Design retrieval pipelines with embeddings and reranking, and measure retrieval quality separately from end-to-end answer accuracy.
+- **Local LLM Inference**: Pick models through side-by-side testing and serve them locally with llama.cpp and Ollama to keep data in-house and costs predictable.
+- **Voice AI**: Combine STT, TTS, and language detection for Thai and English voice interaction.
+- **Computer Vision**: Open-vocabulary detection and segmentation, OCR, VLM-based identification, and training YOLO, RT-DETR, and DINOv3 detectors.
+- **Synthetic Data**: Generate training data from 3D models with Unity Perception and domain randomization, and export models to ONNX and Unity Sentis for on-device inference.
+- **Backend & MLOps**: Ship AI as FastAPI microservices with REST and streaming (SSE) APIs, tested with Pytest and packaged with Docker.
+- **AI Leadership**: Set technical direction across AI projects, taking each idea from feasibility, data, and architecture through deployment and maintenance.
 
 ---
 
-## 👨‍💻 **Programming Languages**
+## 🛠 **Tech Stack**
 
-- **Python**  
-- **R**  
-- **SQL**
-- **C#**  
-- **DAX**  
-- **Basic HTML**  
-- **Basic Pine Script**
+- **Generative & Multimodal AI**: LLMs, VLMs, RAG, Agentic AI, Embeddings & Reranking, LLM Evaluation, Prompt Engineering, OCR, STT, TTS, LangGraph, LangChain, LangSmith, llama.cpp, Ollama
+- **AI APIs**: Claude, ChatGPT, Google Gemini, OpenRouter
+- **Machine Learning & Deep Learning**: Computer Vision, Object Detection & Segmentation, NLP, Synthetic Data Generation, PyTorch, OpenCV, Hugging Face, Scikit-learn, Pandas, NumPy
+- **Backend, Data & MLOps**: FastAPI, PostgreSQL (pgvector), ChromaDB, MongoDB, MySQL, Microservices, REST & Streaming APIs (SSE), Pytest, ONNX, Unity Sentis, Docker, Git/GitHub, n8n, Tableau
+- **Programming Languages**: Python, C#
 
 ---
 
-## 🗣 **Languages**
+## 💼 **Experience**
 
-- **Thai** (Native)  
-- **English** (B1)
+- **AI and Machine Learning Engineer**, CUBIC X Co., Ltd. (Aug 2025 - Present)  
+  Lead the AI team and build conversational AI, multimodal, and computer vision systems end to end.
+- **Data Scientist Intern**, Supalai Public Company Limited (Nov 2024 - Dec 2024)  
+  AutoML deployment with FastAPI, YOLO-based person detection, and Azure Synapse data pipelines.
+- **Data Analyst Intern**, Supalai Public Company Limited (Jul 2024 - Oct 2024)  
+  Defect forecasting, Thai-language text classification, data scraping, and Tableau dashboards.
 
 ---
 
 ## 🎓 **Education**
 
-### **Silpakorn University** (2021 - Present)  
-**Bachelor of Science in Data Science**
+### **Silpakorn University** (2021 - 2025)  
+**Bachelor of Science in Data Science** (GPA 3.59)
+
+---
+
+## 📄 **Conference**
+
+Presented *"Convolutional Neural Network Approaches for Classifying Abnormal Tongue Characteristics"* at the **Asia Joint Conference on Computing (AJCC)**.
+
+---
+
+## 🗣 **Languages**
+
+- **Thai** (Native)
+- **English** (B1)
 
 ---
 
@@ -74,26 +75,12 @@ As a Data Science student at **Silpakorn University**, I have a strong foundatio
 
 ## 📍 **Contact Information**
 
-**Location:** 44/86 Ramintra 34 St., Bangkok 10230, Thailand  
+**Location:** Bangkok, Thailand  
 **Phone:** 090-985-1712  
 **Email:** [phattaraphol.phee@gmail.com](mailto:phattaraphol.phee@gmail.com)
 
 ---
 
----
-
-## 🚀 Career Interests
-
-💼 I’m actively seeking **full-time positions** in:  
-- **Data Scientist**  
-- **Machine Learning Engineer**  
-- **AI Engineer**  
-- Or any related/adjacent roles in the AI/ML domain
-
-I'm passionate about applying my skills in real-world projects and contributing to innovative teams.
-
----
-
 Feel free to explore my repositories and get in touch  
-if you're interested in collaborating or learning more about my work!  
+if you're interested in collaborating or learning more about my work!
 👉 [https://github.com/PuddingPotato?tab=repositories](https://github.com/PuddingPotato?tab=repositories)
